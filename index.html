@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <meta
+      name="description"
+      content="CX-01 氢鹏产业雷达：SOEC/SOFC 产业情报 Agent 的公开展示与模拟体验。"
+    />
+    <title>CX-01 氢鹏产业雷达 · Agent Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="返回首页">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span>CX-01</span>
+          <small>氢鹏产业雷达</small>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="#experience">模拟体验</a>
+          <a href="#workflow">工作流程</a>
+          <a href="#boundaries">能力边界</a>
+          <a href="#evidence">运行证据</a>
+        </nav>
+        <span class="demo-pill"><i></i>公开展示 · 模拟模式</span>
+      </header>
+
+      <main id="top">
+        <section class="hero section-wrap">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span>HYDROGEN &amp; FUEL CELL INTELLIGENCE</p>
+            <h1>把产业信息，<br /><em>变成可行动的雷达。</em></h1>
+            <p class="hero-lede">
+              CX-01 是一个面向 SOEC / SOFC 产业的情报简报 Agent。它从公开来源中收集、核验、归纳技术、项目与投资动态，再为不同受众生成可直接阅读的简报。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#experience">开始模拟体验 <span>↗</span></a>
+              <a class="button button-ghost" href="#boundaries">先看能力边界</a>
+            </div>
+            <p class="hero-note"><span class="lock-icon">⌁</span> 本站不连接真实 Hermes、飞书、微信或任何 API</p>
+          </div>
+
+          <div class="hero-visual" aria-label="Agent 状态示意">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="signal-ring ring-one"></div>
+            <div class="signal-ring ring-two"></div>
+            <div class="radar-card glass-card">
+              <div class="card-topline">
+                <span class="mono-label">AGENT / CX-01</span>
+                <span class="live-status"><i></i> DEMO READY</span>
+              </div>
+              <div class="radar-title">今日简报<br /><strong>任务链路</strong></div>
+              <div class="mini-grid">
+                <div><span>INPUT</span><b>Feishu</b><small>文字 / 语音</small></div>
+                <div><span>SCOPE</span><b>SOEC · SOFC</b><small>全球公开信息</small></div>
+                <div><span>VERIFY</span><b>Cross-check</b><small>来源可追溯</small></div>
+                <div><span>OUTPUT</span><b>5 messages</b><small>受众分层</small></div>
+              </div>
+              <div class="card-footer"><span>SIMULATION DATASET</span><span class="pulse-bar"><i></i><i></i><i></i><i></i><i></i></span></div>
+            </div>
+            <div class="float-tag tag-top"><span>01</span> 来源核验</div>
+            <div class="float-tag tag-bottom"><span>05</span> 条消息输出</div>
+          </div>
+        </section>
+
+        <section class="metrics section-wrap" aria-label="Agent 概览数据">
+          <div class="metric"><strong>5</strong><span>受众化输出</span><small>总简报 + 四类群文本</small></div>
+          <div class="metric"><strong>4<span class="metric-unit">步</span></strong><span>核验思路</span><small>收集 · 去重 · 交叉核验 · 标注</small></div>
+          <div class="metric"><strong>0</strong><span>公开 API 入口</span><small>展示站不接入真实权限</small></div>
+          <div class="metric metric-accent"><strong>1<span class="metric-unit">—</span>4</strong><span>分钟参考耗时</span><small>基于已验证运行记录</small></div>
+        </section>
+
+        <section id="experience" class="experience section-wrap section-block">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span>01 / SIMULATED EXPERIENCE</p>
+              <h2>像真的一样看懂它，<br /><em>但不会真的调用它。</em></h2>
+            </div>
+            <p class="section-intro">点击一个预设场景，查看 CX-01 如何解析指令、核验信息并组织输出。所有回复均为本地演示数据。</p>
+          </div>
+
+          <div class="experience-grid">
+            <div class="scenario-list" role="list" aria-label="预设演示场景">
+              <button class="scenario active" data-scenario="daily" type="button">
+                <span class="scenario-index">01</span><span><b>生成今日简报</b><small>技术 · 项目 · 投资</small></span><span class="arrow">→</span>
+              </button>
+              <button class="scenario" data-scenario="tech" type="button">
+                <span class="scenario-index">02</span><span><b>追踪技术突破</b><small>SOEC / SOFC 技术进展</small></span><span class="arrow">→</span>
+              </button>
+              <button class="scenario" data-scenario="project" type="button">
+                <span class="scenario-index">03</span><span><b>深挖项目机会</b><small>能源集团 · 招标 · 合作</small></span><span class="arrow">→</span>
+              </button>
+              <div class="scenario-tip"><span class="tip-icon">✦</span><div><b>体验提示</b><p>这是预设演示，不是实时问答。页面不会上传你的输入，也不会调用外部服务。</p></div></div>
+            </div>
+
+            <div class="chat-window" aria-live="polite">
+              <div class="chat-header"><span class="window-dots"><i></i><i></i><i></i></span><span class="mono-label">CX-01 / PREVIEW SESSION</span><span class="chat-lock">LOCAL ONLY</span></div>
+              <div class="chat-body" id="chat-body">
+                <div class="chat-time">TODAY · 09:00</div>
+                <div class="message message-user"><span class="message-label">YOU</span><p>生成 SOEC/SOFC 今日简报，重点关注国内技术进展和重大项目。</p></div>
+                <div class="message message-agent"><span class="message-label">CX-01</span><p class="agent-response">已解析：SOEC + SOFC<br />范围：近期公开信息<br />重点：技术进展、重大项目、合作信号</p></div>
+                <div class="process-row"><span class="process-dot"></span><span>正在执行预设核验流程</span><span class="process-line"></span><span class="process-count">04 / 04</span></div>
+                <div class="result-preview">
+                  <div class="result-head"><span class="result-tag">OUTPUT READY</span><span>5 条消息 · 纯文本排版</span></div>
+                  <h3>SOEC / SOFC 产业简报</h3>
+                  <p>总简报聚焦技术突破、项目阶段、投资动作与产业链影响；每条信息附来源状态和原始链接。</p>
+                  <div class="result-chips"><span>已确认事实</span><span>分析观点</span><span>待核验线索</span></div>
+                </div>
+              </div>
+              <div class="chat-footer"><span class="typing-indicator"><i></i><i></i><i></i></span><span>选择左侧场景继续体验</span><span class="fake-send">↗</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="workflow" class="workflow section-wrap section-block">
+          <div class="section-heading">
+            <p class="eyebrow"><span class="eyebrow-line"></span>02 / OPERATING LOGIC</p>
+            <h2>不是“搜到什么发什么”，<br /><em>而是一条有标准的判断链。</em></h2>
+          </div>
+          <div class="workflow-track">
+            <div class="workflow-step"><span class="step-number">01</span><span class="step-icon">⌕</span><h3>解析任务</h3><p>识别主题、地区、时间范围和受众目标。</p></div>
+            <div class="workflow-step"><span class="step-number">02</span><span class="step-icon">◌</span><h3>收集来源</h3><p>优先政府机构、企业公告、项目文件和研究机构。</p></div>
+            <div class="workflow-step"><span class="step-number">03</span><span class="step-icon">◎</span><h3>交叉核验</h3><p>去重、比对原文，区分事实、观点和待核验线索。</p></div>
+            <div class="workflow-step"><span class="step-number">04</span><span class="step-icon">↗</span><h3>分层输出</h3><p>生成总简报与四类受众文本，按顺序投递。</p></div>
+          </div>
+          <div class="source-principle"><span>优先级</span><b>官方原始发布</b><i>→</i><b>企业与项目公告</b><i>→</i><b>研究机构</b><i>→</i><b>可信行业媒体</b></div>
+        </section>
+
+        <section class="outputs section-wrap section-block">
+          <div class="section-heading split-heading">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span>03 / OUTPUT SYSTEM</p><h2>同一份事实，<br /><em>五种使用场景。</em></h2></div>
+            <p class="section-intro">五条消息不是简单复制，而是根据不同受众改变信息密度、判断角度和行动重点。</p>
+          </div>
+          <div class="output-grid">
+            <article class="output-card output-main"><span class="output-number">01</span><span class="output-label">总简报</span><h3>全局判断</h3><p>把技术、项目、投资与产业链信号放在同一张地图上。</p><div class="card-arrow">↗</div></article>
+            <article class="output-card"><span class="output-number">02</span><span class="output-label">客户群文本</span><h3>合作机会</h3><p>突出商业价值、影响和可行动的合作线索。</p><div class="card-arrow">↗</div></article>
+            <article class="output-card"><span class="output-number">03</span><span class="output-label">合作伙伴群</span><h3>技术深度</h3><p>关注关键参数、项目阶段、设备与系统合作需求。</p><div class="card-arrow">↗</div></article>
+            <article class="output-card"><span class="output-number">04</span><span class="output-label">内部群文本</span><h3>下一步行动</h3><p>把行业信号转成业务关联、行动建议和待确认问题。</p><div class="card-arrow">↗</div></article>
+            <article class="output-card"><span class="output-number">05</span><span class="output-label">行业交流群</span><h3>趋势影响</h3><p>讨论行业变化和产业链影响，不夹带内部品牌信息。</p><div class="card-arrow">↗</div></article>
+          </div>
+        </section>
+
+        <section id="boundaries" class="boundaries section-wrap section-block">
+          <div class="section-heading">
+            <p class="eyebrow"><span class="eyebrow-line"></span>04 / BOUNDARIES</p>
+            <h2>能力越清楚，<br /><em>信任才越具体。</em></h2>
+          </div>
+          <div class="boundary-grid">
+            <div class="boundary-column allowed"><div class="boundary-title"><span>✓</span><h3>它擅长</h3></div><ul><li>整理公开的 SOEC/SOFC 技术与产业动态</li><li>追踪项目、招标、投资和合作信号</li><li>核对日期、来源机构和原始链接</li><li>把同一组事实改写成不同受众的表达</li></ul></div>
+            <div class="boundary-column restricted"><div class="boundary-title"><span>×</span><h3>它不会</h3></div><ul><li>替代投资决策、法律判断或商业尽调</li><li>把传闻、营销语或合作意向写成事实</li><li>处理隐私、合同、报价和内部机密</li><li>向微信群或未授权联系人发送内容</li></ul></div>
+            <div class="boundary-callout"><span class="callout-mark">!</span><p>当来源冲突、语音不清、图片授权不明或投递不完整时，Agent 应暂停并交给人工确认。</p></div>
+          </div>
+        </section>
+
+        <section id="evidence" class="evidence section-wrap section-block">
+          <div class="evidence-card glass-card">
+            <div class="evidence-copy"><p class="eyebrow"><span class="eyebrow-line"></span>05 / VERIFIED IN PRACTICE</p><h2>这不是一张效果图，<br /><em>这是一次真实链路记录。</em></h2><p>公开站点展示经过脱敏的运行证据，不展示权限、密钥、会话 ID 或私聊内容。</p><span class="evidence-badge"><i></i> LAST VERIFIED · 2026.08.21</span></div>
+            <div class="timeline"><div class="timeline-item"><span>13:43:50</span><b>微信会话刷新</b><small>收到“刷新会话”</small></div><div class="timeline-item"><span>13:44:39</span><b>飞书收到测试指令</b><small>限流修复测试</small></div><div class="timeline-item"><span>13:44:51</span><b>Agent 完成生成</b><small>回复内容已就绪</small></div><div class="timeline-item final"><span>13:44:55</span><b>转发到微信成功</b><small>用户确认收到</small></div></div>
+          </div>
+        </section>
+
+        <section class="cta section-wrap">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span>PUBLIC SHOWCASE</p><h2>先理解一个 Agent，<br /><em>再决定要不要使用它。</em></h2></div>
+          <a class="button button-primary" href="#experience">回到模拟体验 <span>↗</span></a>
+        </section>
+      </main>
+
+      <footer class="footer section-wrap"><div class="footer-brand"><span class="brand-mark"><span></span><span></span><span></span></span><b>CX-01 氢鹏产业雷达</b></div><p>公开展示版 · 预设数据 · 不连接真实 API</p><p class="footer-meta">SOEC / SOFC · Technology · Projects · Investment</p></footer>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
